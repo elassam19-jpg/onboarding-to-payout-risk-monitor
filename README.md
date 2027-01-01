@@ -4,6 +4,8 @@ A fraud and AML monitoring program built end to end: **KYC checks → CDD risk r
 
 Built with **Python, SQL (SQLite), pandas and Streamlit** on fully synthetic data (5,000 customers, ~74,000 transactions, 90 days).
 
+**[▶ Try the live demo](https://payout-risk-monitor.streamlit.app)** · no install needed
+
 ![Overview](docs/images/overview.png)
 
 ---
