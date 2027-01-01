@@ -420,8 +420,8 @@ def page_ops():
         f.add_histogram(x=decided.hours_to_decision[band == b_].clip(upper=120), name=b_, marker_color=col,
                         opacity=0.75, xbins=dict(size=6))
     f.add_vline(x=48, line_dash="dash", line_color=MUTED, annotation_text="48h SLA", annotation_font_color=MUTED)
-    f.update_layout(barmode="overlay"); f.update_xaxes(title="Hours to decision (capped at 120)")
-    chart(style(f, 320, "Time to decision by priority"), l)
+    f.update_layout(barmode="overlay"); f.update_xaxes(ticksuffix="h")
+    chart(style(f, 320, "Hours from alert to decision (120h+ grouped)"), l)
     precision_by_rule = []
     for k in ["TM01", "TM02", "TM04", "TM05"]:
         sub = decided[decided.rules.str.contains(k)]
