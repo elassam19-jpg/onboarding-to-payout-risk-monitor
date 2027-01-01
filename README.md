@@ -148,4 +148,4 @@ run.sh             optional launcher (sets up the theme and starts the app)
 
 ---
 
-**Mohamed Elassa** · [LinkedIn](https://www.linkedin.com/in/mohamed-elassa-052414282/) · B.S. Financial Technology, NJIT
+**Mohamed Elassa** · [LinkedIn](https://www.linkedin.com/in/mohamed-elassa) · B.S. Financial Technology, NJIT
