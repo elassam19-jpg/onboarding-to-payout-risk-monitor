@@ -1,0 +1,7 @@
+streamlit==1.69.0
+pandas>=2.2
+numpy>=1.26
+plotly>=5.24
+networkx>=3.3
+rapidfuzz>=3.9
+faker>=30.0
